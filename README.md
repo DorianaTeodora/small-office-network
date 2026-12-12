@@ -25,8 +25,7 @@ The lab is used to practise basic IT-Support troubleshooting.
 - Default gateway: 192.168.10.1
 - DNS server: 8.8.8.8
 - Excluded range: 192.168.10.1 – 192.168.10.99 (reserved for gateway, printer and other static devices)
-
-The full router configuration is in [configs/router-config.txt](configs/router-config.txt).
+  
 
 ## Tests
 
