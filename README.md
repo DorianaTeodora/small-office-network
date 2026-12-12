@@ -42,7 +42,7 @@ The full router configuration is in [configs/router-config.txt](configs/router-c
 | # | Fault | Status |
 |---|-------|--------|
 | 1 | [Router interface shut down – clients get no IP](troubleshooting/fault-1-interface-shutdown.md) | Done |
-| 2 | PC with static IP in the wrong network | Planned |
+| 2 | [PC with static IP in the wrong network](static-ip-wrong-network.md) | Done |
 | 3 | Printer with wrong default gateway | Planned |
 
 Each scenario will be documented with: symptom, diagnosis (commands used), cause and fix.
