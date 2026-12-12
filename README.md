@@ -17,6 +17,7 @@ The lab is used to practise basic IT-Support troubleshooting.
 | SW-Office | 2960  | –     | –                     | Access switch         |
 | PC0       | PC    | Fa0   | DHCP (192.168.10.100+) | Client               |
 | PC1       | PC    | Fa0   | DHCP (192.168.10.100+) | Client               |
+| PC2       | PC    | Fa0   | DHCP (192.168.20.10+) | Client               |
 | Printer0  | Printer | Fa0 | 192.168.10.50 (static) | Network printer      |
 
 ## DHCP settings
